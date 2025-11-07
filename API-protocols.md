@@ -23,9 +23,9 @@ These are the keys that server will send to clients, with the additional informa
 
 | Message type (`"type"`) | Description | Fields |
 |:--------------|:-------------|:--------|
-| `register` | Client wants to join the server | `clientName: String` |
-| `move` | Player moves his paddle | `direction: "up" \| "down"` |
-| `exit` | Client exits the application and server | — |
+| `acceptRegister` | Server confirms to client that has been correctly registered | --- |
+| `denyRegister` | Server doesn't allow client to register for a certain reason | `reason: String` |
+| `startGame` | Server has created a game with 2 players and will start sending game info | `players: String[2]` |
 
 ### JSON example
 
