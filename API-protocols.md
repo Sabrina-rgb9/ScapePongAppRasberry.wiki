@@ -8,6 +8,7 @@ These are the keys that server expects to receive, and the additional informatio
 | `register` | Client wants to join the server | `clientName: String` |
 | `move` | Player moves his paddle | `direction: "up" \| "down"` |
 | `exit` | Client exits the application and server | — |
+| `requestConfiguration` | Client asks to receive the configuration stored in server | — |
 
 **Example JSON:**
 
@@ -23,12 +24,12 @@ These are the keys that server will send to clients, with the additional informa
 
 | Message type (`"type"`) | Description | Fields |
 |:--------------|:-------------|:--------|
-| `acceptRegister` | Server confirms to client that has been correctly registered | --- |
+| `acceptRegister` | Server confirms to client that has been correctly registered | — |
 | `denyRegister` | Server doesn't allow client to register for a certain reason | `reason: String` |
 | `startGame` | Server has created a game with 2 players and will start sending game info | `players: String[2]` |
-| `startCountdown` | Server notifies players that it will start a countdown before starting the match | --- |
+| `startCountdown` | Server notifies players that it will start a countdown before starting the match | — |
 | `remainingCountdown` | Server sends the remaining ticks of the coundown | `remainingCountdown: int` |
-| `endCountdown` | Game will start | --- |
+| `endCountdown` | Game will start | — |
 | `gameState` (*)| Server sends the current game situation to players (positions, score, etc.) | See details below |
 | `gameOutcome` | Who won and lost the game | `winner: String`, `loser: String` |
 
