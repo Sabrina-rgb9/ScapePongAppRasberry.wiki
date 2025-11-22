@@ -26,7 +26,7 @@ These are the keys that server will send to clients, with the additional informa
 |:--------------|:-------------|:--------|
 | `acceptRegister` | Server confirms to client that has been correctly registered | — |
 | `denyRegister` | Server doesn't allow client to register for a certain reason | `reason: String` |
-| `startGame` | Server has created a game with 2 players and will start sending game info | `players: String[2]` |
+| `startGame` | Server has created a game with 2 players and will start sending game info | `player1: String`, `player2: String` |
 | `startCountdown` | Server notifies players that it will start a countdown before starting the match | — |
 | `remainingCountdown` | Server sends the remaining ticks of the coundown | `remainingCountdown: int` |
 | `endCountdown` | Game will start | — |
