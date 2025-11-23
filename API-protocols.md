@@ -6,7 +6,8 @@ These are the keys that server expects to receive, and the additional informatio
 | Message type (`"type"`) | Description | Fields |
 |:--------------|:-------------|:--------|
 | `register` | Client wants to join the server | `clientName: String` |
-| `move` | Player moves his paddle | `direction: "up" \| "down"` |
+| `moveDSK` | Player from Desktop moves his paddle | `direction: "up" \| "down"` |
+| `moveAPP` | Player from Mobile App sends his paddle position | `y: float` |
 | `exit` | Client exits the application and server | — |
 | `requestConfiguration` | Client asks to receive the configuration stored in server | — |
 
