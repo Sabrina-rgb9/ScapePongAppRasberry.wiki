@@ -34,6 +34,7 @@ These are the keys that server will send to clients, with the additional informa
 | `endCountdown` | Game will start | — |
 | `gameState` (*)| Server sends the current game situation to players (positions, score, etc.) | See details below |
 | `gameOutcome` | Who won and lost the game | `winner: String`, `loser: String` |
+| `cancelledGame` | Some player disconnected and game is cancelled | — |
 | `configuration` | Server sends the asked configuration to the player | `configMessage: String` |
 
 ### gameState (*)
